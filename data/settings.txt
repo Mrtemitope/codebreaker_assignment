@@ -1,0 +1,5 @@
+player1_type=human
+player2_type=machine
+code_length=10
+max_attempts=3
+difficulty=Easy

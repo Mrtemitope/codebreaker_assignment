@@ -1,0 +1,2 @@
+Player 2 lost after 3 attempts.
+Player 2 won in 2 attempts!
